@@ -28,7 +28,10 @@ test('every case can be checked, decided and explained', () => {
 test('flawed advice names a known flaw, and sound advice names none', () => {
   for (const c of CASES) {
     if (c.truth === 'flawed') assert.ok(FLAWS[c.flaw], `${c.id}: flaw`);
-    else { assert.equal(c.truth, 'right', c.id); assert.equal(c.flaw, undefined, c.id); }
+    else {
+      assert.equal(c.truth, 'right', c.id);
+      assert.equal(c.flaw, undefined, c.id);
+    }
   }
 });
 
