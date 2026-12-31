@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
+<title>Override, an AI judgment game | Ellie Piroozi</title>
+<meta name="description" content="The AI judgment gym: practise when to accept, verify, challenge or override AI advice at work. Scripted simulation, runs in your browser.">
+<link rel="canonical" href="https://elpiro.design/lab/override/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Override, an AI judgment game | Ellie Piroozi">
+<meta property="og:description" content="Practise when to trust AI advice at work, and get your Trust Profile. Scripted, nothing leaves your browser.">
+<meta property="og:url" content="https://elpiro.design/lab/override/">
+<meta property="og:image" content="https://elpiro.design/assets/og/override.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Override, an AI judgment game | Ellie Piroozi">
+<meta property="og:site_name" content="Ellie Piroozi">
+<meta name="twitter:image" content="https://elpiro.design/assets/og/override.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="preload" href="fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/shared.css">
+</head>
+<body>
+<a class="skip" href="#app">Skip to the app</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-flip" viewBox="0 0 24 24"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></symbol>
+  <symbol id="i-skip" viewBox="0 0 24 24"><path d="m5 4 10 8-10 8z"/><path d="M19 5v14"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="https://elpiro.design/">Ellie Piroozi</a>
+    <nav class="nav" aria-label="Main">
+      <a href="https://elpiro.design/#work" class="keep">Work</a>
+      <a href="https://elpiro.design/#lab" aria-current="page">Apps &amp; Lab</a>
+      <a href="https://elpiro.design/about/" class="keep">About</a>
+      <a href="https://elpiro.design/contact/" class="pill">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app" tabindex="-1">
+  <section class="app-hero">
+    <div class="wrap app-hero-grid">
+      <div>
+        <p class="eyebrow">ELPiro Lab · App 03</p>
+        <h1><span class="sym" aria-hidden="true">Ov</span>Override</h1>
+        <p class="lead">A 5-minute game about working with AI. An AI gives you advice on four work decisions. Some advice is good, some has a hidden flaw. Your job: decide when to <b>follow</b> it and when to <b>override</b> it.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#play">Start with the guide<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn" href="#teams">For teams and enterprises</a>
+        </div>
+      </div>
+      <nav class="page-map" aria-label="On this page">
+        <p class="pm-h">On this page</p>
+        <ol>
+          <li><a href="#play"><span>01</span><b>Play</b><small>A 1-minute guide, then 4 decisions</small></a></li>
+          <li><a href="#why"><span>02</span><b>Why it matters</b><small>The idea behind the game</small></a></li>
+          <li><a href="#teams"><span>03</span><b>For teams</b><small>Use it in your organisation</small></a></li>
+        </ol>
+        <p class="pm-note">Simulation: the AI is scripted and every company is fictional. Nothing is sent or saved.</p>
+      </nav>
+    </div>
+  </section>
+
+  <section class="chapter play" id="play" aria-labelledby="play-h">
+    <div class="wrap">
+      <header class="ch-head"><span class="ch-n">01</span><div><h2 id="play-h">Play</h2><p>Read the short guide, choose your role, then make four decisions.</p></div></header>
+      <div class="stage" id="stage">
+        <div class="stage-bar">
+          <button type="button" class="back" id="back" disabled><svg class="icon" aria-hidden="true"><use href="#i-left"/></svg><span>Back</span></button>
+          <span class="stage-step" id="stage-step" aria-live="polite"></span>
+          <ol class="dots" id="dots" aria-label="Round progress"></ol>
+          <div class="bar-right">
+            <button type="button" class="bar-jump" id="bar-jump" hidden><svg class="icon" aria-hidden="true"><use href="#i-skip"/></svg><span>Jump to the next case</span></button>
+            <button type="button" class="guide-btn" id="guide-btn" hidden>Guide</button>
+          </div>
+        </div>
+        <div class="viewport"><div class="slide" id="slide"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter why" id="why" aria-labelledby="why-h">
+    <div class="wrap">
+      <header class="ch-head"><span class="ch-n">02</span><div><h2 id="why-h">Why it matters</h2><p>AI is now part of everyday work. Knowing when to trust it is a skill, and skills need practice.</p></div></header>
+      <div class="why-grid">
+        <div class="why-card"><span class="why-k">The problem</span><h3>AI sounds just as sure when it is wrong.</h3><p>People who use automated advice tend to fall into one of two traps: following it without checking, which researchers call automation bias, or ignoring it out of habit. Both are costly.</p></div>
+        <div class="why-card"><span class="why-k">The goal</span><h3>Trust AI exactly as much as the evidence allows.</h3><p>Follow advice when the evidence holds. Check it when one claim decides everything. Override it when it is wrong. Keep a person involved where judgement matters.</p></div>
+        <div class="why-card"><span class="why-k">The game</span><h3>Practise that judgement safely.</h3><p>Short decisions from your own job, with a clear outcome after each one and a profile of how you trust AI at the end.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="chapter teams" id="teams" aria-labelledby="teams-h">
+    <div class="wrap">
+      <header class="ch-head"><span class="ch-n">03</span><div><h2 id="teams-h">For teams and enterprises</h2><p>Bring Override, or an app like it, to your organisation.</p></div></header>
+      <div class="teams-box">
+        <p class="teams-lead">Rolling out Copilot, ChatGPT Enterprise or your own AI agents? Your people need practice in judging AI output, not only in prompting. Override can be tailored to your teams, your tools and your real decisions.</p>
+        <div class="offers">
+          <div class="offer"><span class="o-n">01</span><h3>Team edition</h3><p>Cases written for your roles and your domain, with your terminology, for onboarding or AI-literacy training.</p></div>
+          <div class="offer"><span class="o-n">02</span><h3>Facilitated workshop</h3><p>A live session: teams play, compare Trust Profiles and agree on when AI output needs a human check.</p></div>
+          <div class="offer"><span class="o-n">03</span><h3>A custom app for you</h3><p>Need a different interactive tool, such as a training game, an AI assistant prototype or an internal demo? I design and build it with you.</p></div>
+        </div>
+        <div class="teams-cta">
+          <a class="btn btn-primary" href="https://cal.com/ellie-p-tngyf8/20min" target="_blank" rel="noopener">Book a 20-minute call<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn" href="https://elpiro.design/contact/">Get in touch</a>
+          <p class="small-note">For EU organisations: the EU AI Act asks providers and deployers of AI systems to ensure sufficient AI literacy among their staff (Article 4, applying since 2 February 2025). Override supports that kind of training; it is not a compliance certificate.</p>
+        </div>
+      </div>
+      <details class="about-sim">
+        <summary>About this simulation: method and limitations</summary>
+        <div class="how-grid">
+          <div><h3>How it is scored</h3><p>Every decision lands in a 2×2: was the AI right, and did you follow it? Following sound advice is earned trust; following flawed advice is over-trust; overriding sound advice is under-trust; overriding flawed advice is a good catch. Research on automation bias (for example Parasuraman &amp; Manzey, <i>Human Factors</i>, 2010) describes the first two traps.</p></div>
+          <div><h3>Bare vs transparent advice</h3><p>Half the cases show bare advice: a recommendation and one reason. The other half show transparent advice: confidence, dated sources and what the AI did not check. Your profile compares how you did with each.</p></div>
+          <div><h3>Limitations</h3><p>The cases are short, scripted scenarios with one intended answer; real decisions are messier. A round of four decisions is a snapshot, not a measure of skill. Nothing is stored, and reloading starts over.</p></div>
+        </div>
+      </details>
+    </div>
+  </section>
+<section class="lab-hire" aria-labelledby="hire-override">
+  <div class="lab-hire-in">
+    <p class="lab-hire-k">Why I built it</p>
+    <p>As AI advice enters everyday work, the harder skill is judging it. I designed Override as a scripted simulation, so every flaw is deliberate and every outcome can be explained after each decision.</p>
+    <h2 id="hire-override">Hiring for a product or Scrum Master role?</h2>
+    <p class="lab-hire-btns"><a class="btn btn-primary" href="https://elpiro.design/contact/">Contact me</a> <a class="btn" href="https://elpiro.design/about/#at-a-glance">See my experience</a></p>
+  </div>
+</section>
+</main>
+
+<button type="button" class="to-top" id="toTop" aria-label="Back to top" hidden><svg viewBox="0 0 48 48" aria-hidden="true"><circle class="ring-bg" cx="24" cy="24" r="21"/><circle class="ring" cx="24" cy="24" r="21" pathLength="100"/><path class="arr" d="M24 31V17M17 23l7-7 7 7"/></svg></button>
+<div id="toast-slot" aria-live="polite"></div>
+<footer class="site-footer"><div class="wrap"><span>© Ellie Piroozi · ELPiro Lab</span><a href="https://elpiro.design/#lab">← All apps</a></div></footer>
+<script src="js/cases.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

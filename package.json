@@ -1,0 +1,14 @@
+{
+  "name": "override",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practise when to accept, verify, challenge or override AI advice at work. Scripted browser game, no AI calls.",
+  "homepage": "https://elpiro.design/lab/override/",
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node --test tests/content.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
